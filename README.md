@@ -103,7 +103,7 @@ I study **Medical Informatics** at Hochschule Niederrhein (Krefeld, Germany). Be
 
 ## Author
 
-**Omar Chaouch**, Medical Informatics student · [LinkedIn](#) · [Portfolio](#)
+**Omar Chaouch**, Medical Informatics student · [LinkedIn](https://www.linkedin.com/in/omar-chaouch-5200ba18a)
 
 ## License
 
