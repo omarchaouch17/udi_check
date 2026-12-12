@@ -1,0 +1,7 @@
+pandas>=2.0
+openpyxl>=3.1
+pytest>=8.0
+# later phases:
+# rapidfuzz>=3.0
+# requests>=2.31
+# streamlit>=1.30
